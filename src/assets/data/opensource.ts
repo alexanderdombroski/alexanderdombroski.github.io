@@ -36,6 +36,7 @@ export const issues: Contribution[] = [
 ];
 
 export const prs: Contribution[] = [
+  { ...ASTRO, id: 19046 },
   { ...ASTRO, id: 17076 },
   { ...VS_CODE, id: 318104 },
   { ...ASTRO, id: 16762 },
