@@ -2,8 +2,12 @@ import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { Octokit } from 'octokit';
 import pLimit from 'p-limit';
-import { issues, prs, type Contribution } from '../src/assets/data/opensource';
-import { overrides, additionalProjects } from '../src/assets/data/overrides';
+import {
+  issues,
+  prs,
+  type Contribution,
+} from '../src/assets/data/opensource.ts';
+import { overrides, additionalProjects } from '../src/assets/data/overrides.ts';
 import { loadEnvFile } from 'node:process';
 
 type CacheManifest = Record<string, string>; // key → ISO timestamp
