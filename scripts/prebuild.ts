@@ -14,7 +14,7 @@ type CacheManifest = Record<string, string>; // key → ISO timestamp
 
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN;
 
-if (!GITHUB_TOKEN) {
+if (!process.env.GITHUB_TOKEN) {
   loadEnvFile(path.join(import.meta.dirname, '..', '.env'));
 }
 
