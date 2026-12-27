@@ -3,7 +3,6 @@ import globals from 'globals';
 import { defineConfig } from 'eslint/config';
 import astro from 'eslint-plugin-astro';
 import svelte from 'eslint-plugin-svelte';
-import * as mdx from 'eslint-plugin-mdx';
 import { parser as tsParser, plugin as tsPlugin } from 'typescript-eslint';
 
 /**
@@ -103,17 +102,9 @@ export default defineConfig([
       '@typescript-eslint/no-unused-vars': 'warn',
     },
   },
-  {
-    ...mdx.flat,
-    rules: {
-      'no-unused-vars': 'off',
-      semi: 'off',
-    },
-  },
-  { ...mdx.flatCodeBlocks },
   ...astro.configs['flat/recommended'],
   {
-    files: ['**/*.astro', '**/*.mdx'],
+    files: ['**/*.astro'],
     languageOptions: {
       parserOptions: {
         project: './tsconfig.json',
